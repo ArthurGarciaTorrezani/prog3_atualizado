@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Arvore" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Tweet" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/Tweets" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/listas-prog3" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/research-tree" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/tp3/inverse-polish-notation-calculator" vcs="Git" />
+  </component>
+</project>

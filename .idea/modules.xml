@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Arvore/Arvore.iml" filepath="$PROJECT_DIR$/Arvore/Arvore.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prog3.iml" filepath="$PROJECT_DIR$/Prog3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tweet/Tweet.iml" filepath="$PROJECT_DIR$/Tweet/Tweet.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Tweets/Tweets.iml" filepath="$PROJECT_DIR$/Tweets/Tweets.iml" />
+      <module fileurl="file://$PROJECT_DIR$/recursividade/recursividade.iml" filepath="$PROJECT_DIR$/recursividade/recursividade.iml" />
+      <module fileurl="file://$PROJECT_DIR$/research-tree/research-tree.iml" filepath="$PROJECT_DIR$/research-tree/research-tree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/telegram-datasearch-dev/telegram-datasearch-dev.iml" filepath="$PROJECT_DIR$/telegram-datasearch-dev/telegram-datasearch-dev.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tp2tt/tp2tt.iml" filepath="$PROJECT_DIR$/tp2tt/tp2tt.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tp3/tp3.iml" filepath="$PROJECT_DIR$/tp3/tp3.iml" />
+    </modules>
+  </component>
+</project>
